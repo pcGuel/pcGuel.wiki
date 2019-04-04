@@ -1,1 +1,1 @@
-Welcome to the pcGuel wiki!
+Tenha fé, e acredite!![pcGuel](https://cache-assets.meadd.com/photos/full/65525097.jpg)
